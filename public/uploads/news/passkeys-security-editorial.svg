@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">Passkey sign-in on a protected device</title>
+  <desc id="description">An original illustration of a phone, a passkey, and a security shield.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#092b3c"/>
+      <stop offset="1" stop-color="#126b73"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#edf6ff"/>
+      <stop offset="1" stop-color="#c5e0ec"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4de2c2"/>
+      <stop offset="1" stop-color="#38a8dd"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#04232d" flood-opacity=".4"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" rx="34" fill="url(#background)"/>
+  <circle cx="240" cy="150" r="150" fill="#5be0cb" opacity=".09"/>
+  <circle cx="1000" cy="540" r="190" fill="#58c9ff" opacity=".1"/>
+  <g fill="none" stroke="#a5f2e5" stroke-opacity=".3" stroke-width="3">
+    <path d="M175 500c90-60 150-60 230 0m-230-30c70-45 120-45 190 0"/>
+    <path d="M860 150c80 55 130 55 210 0m-210 35c62 42 100 42 162 0"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="245" y="95" width="340" height="500" rx="48" fill="#0c2538" stroke="#a9d8e5" stroke-width="5"/>
+    <rect x="265" y="120" width="300" height="450" rx="31" fill="url(#phone)"/>
+    <rect x="355" y="137" width="120" height="13" rx="7" fill="#7793a4"/>
+    <circle cx="415" cy="232" r="54" fill="#d2ebef"/>
+    <path d="M415 199c-19 0-35 15-35 34v12h70v-12c0-19-16-34-35-34z" fill="#248e9b"/>
+    <circle cx="415" cy="229" r="13" fill="#38b7ad"/>
+    <text x="415" y="326" text-anchor="middle" fill="#17344a" font-family="Arial, sans-serif" font-size="26" font-weight="700">Welcome back</text>
+    <text x="415" y="357" text-anchor="middle" fill="#5b7685" font-family="Arial, sans-serif" font-size="17">Sign in with a passkey</text>
+    <rect x="305" y="393" width="220" height="58" rx="18" fill="#157e88"/>
+    <text x="415" y="429" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="19" font-weight="700">Use passkey</text>
+    <circle cx="415" cy="526" r="12" fill="#9cb8c0"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M823 176 958 226v111c0 104-64 176-135 211-71-35-135-107-135-211V226z" fill="url(#shield)"/>
+    <path d="m760 335 42 42 83-91" fill="none" stroke="#073e4b" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="823" cy="357" r="204" fill="none" stroke="#8ff0dc" stroke-opacity=".35" stroke-width="3" stroke-dasharray="8 14"/>
+  </g>
+  <g transform="translate(735 500) rotate(-12)">
+    <circle cx="0" cy="0" r="38" fill="#ffe08a"/>
+    <circle cx="0" cy="0" r="13" fill="#12616b"/>
+    <path d="M35 0h143v23h-35v24h-27V23H81V0" fill="#ffe08a"/>
+  </g>
+  <path d="m1040 138 8 22 22 8-22 8-8 22-8-22-22-8 22-8zM686 135l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#ffe08a"/>
+</svg>

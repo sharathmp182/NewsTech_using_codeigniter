@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">AI assistants helping a team work</title>
+  <desc id="description">An original illustration of an AI chat interface, connected ideas, and a laptop.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b3a"/>
+      <stop offset="1" stop-color="#34246e"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2b50"/>
+      <stop offset="1" stop-color="#10182d"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#65e5ff"/>
+      <stop offset="1" stop-color="#a88bff"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#080c20" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" rx="34" fill="url(#background)"/>
+  <circle cx="170" cy="145" r="118" fill="#6c66ff" opacity=".12"/>
+  <circle cx="1050" cy="535" r="175" fill="#48dcff" opacity=".1"/>
+  <path d="M92 495 230 360l110 63 130-157 105 85" fill="none" stroke="#77dfff" stroke-opacity=".42" stroke-width="4"/>
+  <g fill="#a1eaff">
+    <circle cx="92" cy="495" r="8"/><circle cx="230" cy="360" r="8"/>
+    <circle cx="340" cy="423" r="8"/><circle cx="470" cy="266" r="8"/>
+    <circle cx="575" cy="351" r="8"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="340" y="115" width="640" height="385" rx="28" fill="#dce8ff"/>
+    <rect x="357" y="132" width="606" height="351" rx="18" fill="url(#screen)"/>
+    <circle cx="388" cy="160" r="6" fill="#ff7c91"/>
+    <circle cx="410" cy="160" r="6" fill="#ffc76d"/>
+    <circle cx="432" cy="160" r="6" fill="#6de0bd"/>
+    <rect x="392" y="198" width="210" height="42" rx="21" fill="#263962"/>
+    <text x="418" y="225" fill="#dbe8ff" font-family="Arial, sans-serif" font-size="17">Summarize this research</text>
+    <rect x="525" y="264" width="390" height="126" rx="20" fill="#222f57"/>
+    <circle cx="558" cy="298" r="15" fill="url(#glow)"/>
+    <path d="M558 289v18m-9-9h18m-15-6 12 12m0-12-12 12" stroke="#132043" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="588" y="287" width="270" height="10" rx="5" fill="#9eb4ee"/>
+    <rect x="588" y="310" width="296" height="8" rx="4" fill="#7187bd"/>
+    <rect x="588" y="331" width="252" height="8" rx="4" fill="#7187bd"/>
+    <rect x="588" y="352" width="278" height="8" rx="4" fill="#7187bd"/>
+    <path d="M295 505h730l-71 48H365z" fill="#bdc9e6"/>
+    <path d="M524 514h270l-27 21H551z" fill="#8797be"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="105" y="180" width="190" height="118" rx="22" fill="#f3f5ff"/>
+    <circle cx="139" cy="217" r="13" fill="#806bff"/>
+    <path d="M162 211h94M162 229h74M128 255h126" stroke="#aab5d3" stroke-width="8" stroke-linecap="round"/>
+    <rect x="900" y="412" width="200" height="116" rx="22" fill="#f3f5ff"/>
+    <circle cx="936" cy="449" r="13" fill="#48c9d9"/>
+    <path d="M960 444h104M960 462h82M923 489h141" stroke="#aab5d3" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path d="m209 112 8 21 21 8-21 8-8 21-8-21-21-8 21-8zM1030 178l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#ffe18a"/>
+</svg>
